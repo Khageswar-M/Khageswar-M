@@ -100,18 +100,17 @@ Cross-platform mobile application built around a 10×9 activity matrix with serv
 ## GitHub & LeetCode Stats
 
 <div align="center">
-  <a href="https://github.com/Khageswar-M">
-    <img height="165" src="https://github-stats-extended.vercel.app/api?username=Khageswar-M&show_icons=true&hide_border=true&theme=transparent" alt="Khageswar's GitHub Stats" />
-  </a>
-  <a href="https://github.com/Khageswar-M">
-    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Khageswar-M&layout=compact&hide_border=true&theme=transparent" alt="Khageswar's Top Languages" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://leetcode.com/u/ok3/">
-    <img src="https://leetcard.jacoblin.cool/ok3?theme=dark&font=Inter&ext=heatmap&border=0&radius=10" alt="Khageswar's LeetCode Stats" />
-  </a>
+  <p>
+    <a href="https://www.readmecodegen.com/leetcode-stats-generator/leetcode-stats-card-generator-for-github">
+      <img src="https://www.readmecodegen.com/api/leetcode-stats?username=ok3&theme=github_dark" alt="LeetCode Stats" width="100%" style="border-radius: 10px;" />
+    </a>
+  </p>
+  <br />
+  <p>
+    <a href="https://githubcard.com/Khageswar-M/card?utm_source=github&utm_medium=readme">
+      <img src="https://githubcard.com/Khageswar-M.svg" alt="GitHubCard" width="100%" style="border-radius: 10px;" />
+    </a>
+  </p>
 </div>
 
 ---
