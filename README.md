@@ -2,19 +2,19 @@
 
 # Khageswar Maharana
 
-**Software Engineer | Java & Spring Boot Developer**
+**Java Full Stack Developer**
 
-Building reliable backend systems and practical full-stack applications.
+Building microservices, REST APIs, and full-stack applications with Spring Boot and React.
 
 <p>
-  <a href="https://github.com/Khageswar-M">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
   <a href="https://www.linkedin.com/in/khageswar-maharana-802a02349/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://leetcode.com/u/ok3/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/>
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+  <a href="mailto:khageswarmaharana462@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
@@ -22,92 +22,85 @@ Building reliable backend systems and practical full-stack applications.
 
 ---
 
-## About Me
+## About
 
-I'm a Computer Science graduate focused on Java backend development and full-stack engineering. I enjoy designing REST APIs, working with databases, exploring distributed systems, and building applications that solve practical problems.
+Computer Science graduate (B.Tech, CGPA 8.56/10) with hands-on experience building production-style applications end to end. I focus on Java backend development: designing secure REST APIs, event-driven microservices, caching layers, and CI/CD pipelines, paired with React and React Native frontends.
 
-- **Primary Language:** Java
-- **Backend:** Spring Boot, Spring Security, REST APIs
-- **Frontend:** React.js, JavaScript, HTML, CSS
-- **Databases:** MySQL, Redis, MongoDB
-- **Tools & Technologies:** Git, Docker, Apache Kafka
-- **Problem Solving:** 200+ problems solved
-- **Academic Record:** 8.56 CGPA | Zero backlogs
+- Two internships on live projects (Java Full Stack and Full Stack)
+- 420+ DSA problems solved on LeetCode, 150 on NeetCode
+- Docker, Java Full Stack, and AWS certified
+- Based in Bengaluru, open to Java Full Stack developer roles
 
-## Technical Skills
+## Tech Stack
 
-**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,kafka,redis,mysql&perline=7" alt="Backend and data"/>
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,redux,tailwind,js,html,css&perline=6" alt="Frontend"/>
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,aws,githubactions,git,github,postman,grafana&perline=7" alt="DevOps and tools"/>
+</p>
 
-`Java` `JavaScript` `SQL`
-
-**Backend Development**
-
-`Spring Boot` `Spring Security` `Hibernate` `JPA` `REST APIs` `Microservices`
-
-**Frontend Development**
-
-`React.js` `HTML5` `CSS3`
-
-**Databases & Messaging**
-
-`MySQL` `MongoDB` `Redis` `Apache Kafka`
-
-**Tools & Platforms**
-
-`Git` `GitHub` `Docker` `Maven` `Postman`
+| Area | Technologies |
+| :-- | :-- |
+| Languages | Core Java, JavaScript, SQL |
+| Backend | Spring Boot, Spring Security, REST APIs, gRPC, Microservices, Apache Kafka, Redis |
+| Frontend | React.js, React Native (Expo), Redux, Tailwind CSS, HTML, CSS |
+| Database and ORM | MySQL, Hibernate, JPA |
+| Cloud and DevOps | AWS EC2, Docker, GitHub Actions, CI/CD, Grafana k6 |
 
 ## Featured Projects
 
-### Ninety — AI-Powered Productivity Tracker
+### [ApplyProof](https://github.com/Khageswar-M/apply-proof) | [Live Demo](https://apply-proof-web-app.vercel.app/)
 
-A productivity application designed to help users plan, track, and improve their progress over 90-day periods.
+Full-stack microservices application to track job applications, monitor daily activity, and analyze outcomes.
 
-**Tech Stack:** Java, Spring Boot, Spring AI, Spring Security, MySQL, Redis, React Native, Docker
+- Event-driven analytics with Apache Kafka, MySQL, and gRPC; Redis-based caching and rate limiting
+- CI/CD with GitHub Actions and Docker Hub, deployed to AWS EC2 (ARM64)
 
-### Full-Stack Web Applications
+`Java 21` `Spring Boot` `React` `Redux` `Kafka` `gRPC` `Redis` `MySQL` `Docker` `AWS`
 
-Developing full-stack applications with Java-based backend services, REST APIs, database integration, and modern frontend interfaces.
+### [Patient Management System](https://github.com/Khageswar-M/Patient-Management-System)
 
-**Tech Stack:** Spring Boot, React.js, MySQL, JavaScript
+Microservices platform with a JWT-secured auth service and Spring Cloud Gateway as the single entry point.
 
-> Explore my repositories for source code, implementation details, and project documentation.
+- Asynchronous events via Kafka and low-latency service calls via gRPC, containerized with Docker Compose
+- Load tested with Grafana k6: reduced failures from 50.28% to 0% up to 800 virtual users on a 1 CPU / 1 GB RAM instance
 
-## Education
+`Java 21` `Spring Boot` `Spring Cloud Gateway` `JWT` `Kafka` `gRPC` `MySQL` `Docker`
 
-**B.Tech in Computer Science and Engineering**  
-Aryan Institute of Engineering and Technology, Bhubaneswar, Odisha
+### [Ninety](https://github.com/Khageswar-M/Ninety-project)
 
-**CGPA:** 8.56/10  
-**Academic Record:** Zero backlogs
+Mobile productivity tracker built around a 90-day activity matrix with streak tracking and AI-generated insights.
 
-## Problem Solving
+- Spring Security with JWT, rate limiting, and OTP verification; Redis caching to reduce database load
+- Server-side streak rules and AI insights through Spring AI and Gemini
 
-Consistent practice in data structures, algorithms, and programming challenges to strengthen problem-solving and analytical skills.
+`Spring Boot` `React Native` `Expo` `MySQL` `Redis` `Spring AI`
 
-**200+ problems solved and counting.**
+## Experience
 
-## Typing Performance
+**Full Stack Developer Intern** | Kavya Infoweb Pvt. Ltd. | Mar 2026 - Aug 2026
+Remote, live project work.
+
+**Java Full Stack Developer Intern** | Angodigital Technologies Pvt. Ltd. | Oct 2025 - Nov 2025
+Onsite in Bangalore, live project work.
+
+## Certifications
+
+[Docker](https://github.com/Khageswar-M/Khageswar-M/blob/main/cirtification/Docker-Certification.pdf) | [Java Full Stack](https://github.com/Khageswar-M/Khageswar-M/blob/main/cirtification/Java-Full-Stack-Certification.pdf) | [AWS](https://github.com/Khageswar-M/Khageswar-M/blob/main/cirtification/AWS_Certificate.pdf)
+
+## GitHub Stats
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Typing%20Speed-107%20WPM-2563EB?style=flat-square" alt="Typing Speed"/>
-  <img src="https://img.shields.io/badge/Accuracy-96%25-15803D?style=flat-square" alt="Typing Accuracy"/>
-</p>
-
-<p align="center">
-  <img src="https://github.com/Khageswar-M/Khageswar-M/blob/main/assets/MonkeyTypeTest.png" width="600" alt="Typing test results"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Khageswar-M&show_icons=true&hide_border=true&theme=default" alt="GitHub stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khageswar-M&layout=compact&hide_border=true&theme=default" alt="Top languages"/>
 </p>
 
 ## Contact
 
-- **Email:** [khageswarmaharana462@gmail.com](mailto:khageswarmaharana462@gmail.com)
-- **LinkedIn:** [Khageswar Maharana](https://www.linkedin.com/in/khageswar-maharana-802a02349/)
-- **GitHub:** [Khageswar-M](https://github.com/Khageswar-M)
-- **LeetCode:** [ok3](https://leetcode.com/u/ok3/)
-
----
-
-<div align="center">
-  <sub>Building consistently. Learning continuously. Improving through practice.</sub>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=Khageswar-M&color=64748b&style=flat-square&label=Profile+Views" alt="Profile views"/>
-</div>
+Email: [khageswarmaharana462@gmail.com](mailto:khageswarmaharana462@gmail.com)
+LinkedIn: [Khageswar Maharana](https://www.linkedin.com/in/khageswar-maharana-802a02349/)
+LeetCode: [ok3](https://leetcode.com/u/ok3/)
